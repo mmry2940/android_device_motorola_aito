@@ -18,7 +18,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/motorola/scout',
+    'device/motorola/aito',
     'hardware/mediatek/libmtkperf_client',
     'hardware/mediatek',
     'hardware/motorola',
@@ -168,7 +168,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'scout',
+    'aito',
     'motorola',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
