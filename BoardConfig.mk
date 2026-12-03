@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 BUILD_BROKEN_DUP_RULES := true
-DEVICE_PATH := device/motorola/scout
+DEVICE_PATH := device/motorola/aito
 
 # A/B
 AB_OTA_UPDATER := true
@@ -130,7 +130,7 @@ BOARD_MKBOOTIMG_INIT_ARGS += \
 
 TARGET_NO_KERNEL_OVERRIDE := true
 # Unsets INLINE_KERNEL_BUILDING in envsetup. Without this, soong still runs
-# generated_kernel_includes against kernel/motorola/scout, which does not exist
+# generated_kernel_includes against kernel/motorola/aito, which does not exist
 # (the kernel is reconstructed from stock firmware).
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)-kernel/Image.gz
 # UAPI tarball built from bionic/libc/kernel/uapi (GKI 6.1 layout). Stops
@@ -191,7 +191,7 @@ SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/public
 
 # Udfps
 TARGET_USES_FOD_ZPOS := true
-$(call soong_config_set,surfaceflinger,udfps_lib,//device/motorola/scout/udfps:libudfps_extension.scout)
+$(call soong_config_set,surfaceflinger,udfps_lib,//device/motorola/aito/udfps:libudfps_extension.scout)
 
 # Verified Boot
 BOARD_AVB_ENABLE := true
